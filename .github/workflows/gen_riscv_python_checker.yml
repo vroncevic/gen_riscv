@@ -2,16 +2,13 @@ name: gen_riscv_python_checker
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_riscv/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ main ]
+    branches: [ master, main ]
     paths:
       - 'gen_riscv/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 

@@ -9,13 +9,22 @@ The README is used to introduce the tool and provide instructions on
 how to install the tool, any machine dependencies it may have and any
 other information that should be provided before the tool is installed.
 
-|gen_riscv python checker| |gen_riscv python package| |github issues| |documentation status| |github contributors|
+|gen_riscv python checker| |gen_riscv python package| |gen_riscv interface checker| |gen_riscv isp checker| |gen_riscv srp checker| |github issues| |documentation status| |github contributors|
 
 .. |gen_riscv python checker| image:: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_python_checker.yml/badge.svg
    :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_python_checker.yml
 
 .. |gen_riscv python package| image:: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_package_checker.yml/badge.svg
-   :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_package.yml
+   :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_package_checker.yml
+
+.. |gen_riscv interface checker| image:: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_interface_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_interface_checker.yml
+
+.. |gen_riscv isp checker| image:: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_isp_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_isp_checker.yml
+
+.. |gen_riscv srp checker| image:: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_srp_checker.yml/badge.svg
+   :target: https://github.com/vroncevic/gen_riscv/actions/workflows/gen_riscv_srp_checker.yml
 
 .. |github issues| image:: https://img.shields.io/github/issues/vroncevic/gen_riscv.svg
    :target: https://github.com/vroncevic/gen_riscv/issues
@@ -66,10 +75,8 @@ To install **gen_riscv** type the following
     cd gen_riscv-x.y.z/
     # python3
     wget https://bootstrap.pypa.io/get-pip.py
-    python3 get-pip.py 
-    python3 -m pip install --upgrade setuptools
-    python3 -m pip install --upgrade pip
-    python3 -m pip install --upgrade build
+    python3 get-pip.py
+    python3 -m pip install --upgrade pip setuptools packaging build
     pip3 install -r requirements.txt
     python3 -m build --no-isolation --wheel
     pip3 install ./dist/gen_riscv-*-py3-none-any.whl
@@ -211,7 +218,7 @@ More documentation and info at
 
 |gpl v3 licence| |apache 2.0 licence|
 
-Copyright (C) 2025 - 2026 by `vroncevic.github.io/gen_riscv <https://vroncevic.github.io/gen_riscv>`_
+Copyright (C) 2025 - 2027 by `vroncevic.github.io/gen_riscv <https://vroncevic.github.io/gen_riscv>`_
 
 **gen_riscv** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,
